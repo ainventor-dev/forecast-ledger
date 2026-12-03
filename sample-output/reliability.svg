@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="195" viewBox="0 0 310 195" role="img">
+<title>Model calibration: mean forecast against observed outcome rate, five bins</title>
+<path d="M35 15 V155 H275 M35 155 L275 15" fill="none" stroke="#888"/>
+<text x="120" y="182" fill="currentColor" font-size="11">model probability</text>
+<text x="6" y="20" fill="currentColor" font-size="11">observed rate</text>
+</svg>
